@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23A3621B%22%2F%3E%3Ctext%20x%3D%2250%22%20y%3D%2254%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2258%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20letter-spacing%3D%220%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+<title>Mukambo Privacy Policy</title>
+<link rel="canonical" href="https://vulturenest.org/mukambo-privacy-policy.html">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+  :root {
+    --bg: #FAF7F3;
+    --surface: #FFFFFF;
+    --surface-2: #F1E9DD;
+    --text: #241B10;
+    --text-muted: #6B5A45;
+    --text-faint: #9C8B72;
+    --border: #E6DBC7;
+    --accent: #E8963C;
+    --accent-strong: #A3621B;
+    --accent-soft: #FDF1E0;
+    --accent-soft-border: #F2D7A8;
+    --danger: #B3261E;
+    --shadow: 0 1px 2px rgba(30,20,8,0.05), 0 8px 24px rgba(30,20,8,0.07);
+    --focus: #E8963C;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #140F09;
+      --surface: #1D160D;
+      --surface-2: #251B10;
+      --text: #F3EADD;
+      --text-muted: #BBA88C;
+      --text-faint: #8A7860;
+      --border: #352816;
+      --accent: #F2A64E;
+      --accent-strong: #FFC988;
+      --accent-soft: #241806;
+      --accent-soft-border: #3D2C12;
+      --danger: #E2685D;
+      --shadow: 0 1px 2px rgba(0,0,0,0.25), 0 8px 24px rgba(0,0,0,0.4);
+      --focus: #F2A64E;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #140F09;
+    --surface: #1D160D;
+    --surface-2: #251B10;
+    --text: #F3EADD;
+    --text-muted: #BBA88C;
+    --text-faint: #8A7860;
+    --border: #352816;
+    --accent: #F2A64E;
+    --accent-strong: #FFC988;
+    --accent-soft: #241806;
+    --accent-soft-border: #3D2C12;
+    --danger: #E2685D;
+    --shadow: 0 1px 2px rgba(0,0,0,0.25), 0 8px 24px rgba(0,0,0,0.4);
+    --focus: #F2A64E;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 16.5px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent-strong); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+    border-radius: 3px;
+  }
+
+  h1, h2, h3, .display {
+    font-family: 'Sora', system-ui, sans-serif;
+    color: var(--text);
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+
+  .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+  .shell {
+    display: grid;
+    grid-template-columns: 268px minmax(0, 1fr);
+    min-height: 100vh;
+  }
+
+  .sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    border-right: 1px solid var(--border);
+    background: var(--surface);
+    padding: 28px 22px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .brand {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand img { height: 26px; width: auto; display: block; }
+  .brand .full-name {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+  }
+
+  nav.toc {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    overflow-y: auto;
+  }
+  nav.toc .toc-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+    margin: 0 0 8px 10px;
+  }
+  nav.toc a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 13.5px;
+    padding: 7px 10px;
+    border-radius: 6px;
+    display: flex;
+    gap: 8px;
+    line-height: 1.35;
+  }
+  nav.toc a .n {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    color: var(--text-faint);
+    flex: none;
+    padding-top: 1px;
+  }
+  nav.toc a:hover { background: var(--surface-2); color: var(--text); }
+  nav.toc a.active { background: var(--accent-soft); color: var(--accent-strong); font-weight: 600; }
+  nav.toc a.active .n { color: var(--accent); }
+
+  .meta-block {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--text-faint);
+    line-height: 1.9;
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+    margin-top: auto;
+  }
+  .meta-block strong { color: var(--text-muted); font-weight: 600; }
+
+  main { padding: 56px 32px 120px; display: flex; justify-content: center; }
+  .reading-column { width: 100%; max-width: 720px; }
+
+  .doc-header { margin-bottom: 36px; padding-bottom: 26px; border-bottom: 1px solid var(--border); }
+  .kicker {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--accent-strong);
+    margin: 0 0 10px;
+  }
+  .doc-header h1 { font-size: 36px; font-weight: 800; margin: 0 0 14px; line-height: 1.14; }
+  .doc-header p.lede { color: var(--text-muted); font-size: 16.5px; max-width: 60ch; margin: 0 0 16px; }
+  .doc-header .dates {
+    display: flex; flex-wrap: wrap; gap: 8px 18px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px; color: var(--text-faint);
+  }
+  .doc-header .dates b { color: var(--text-muted); font-weight: 600; }
+
+  .summary-box {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-soft-border);
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin: 28px 0 44px;
+  }
+  .summary-box .label {
+    font-family: 'Sora', sans-serif; font-weight: 700; font-size: 13px;
+    color: var(--accent-strong); margin: 0 0 10px;
+  }
+  .summary-box ul { margin: 0; padding-left: 20px; font-size: 15px; color: var(--text); }
+  .summary-box li { margin-bottom: 6px; }
+  .summary-box li:last-child { margin-bottom: 0; }
+
+  .not-public {
+    display: flex; gap: 12px; align-items: flex-start;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin: 0 0 44px;
+    font-size: 14.5px;
+    color: var(--text-muted);
+  }
+  .not-public b { color: var(--text); }
+
+  section.clause { margin-bottom: 42px; scroll-margin-top: 24px; }
+  section.clause h2 {
+    display: flex; align-items: baseline; gap: 12px;
+    font-size: 20px; font-weight: 800; margin: 0 0 14px;
+  }
+  section.clause h2 .idx {
+    font-family: 'IBM Plex Mono', monospace; font-size: 14px; font-weight: 500;
+    color: var(--accent); flex: none;
+  }
+  section.clause h3 { font-size: 15.5px; font-weight: 700; margin: 22px 0 8px; color: var(--text); }
+  section.clause p { margin: 0 0 14px; color: var(--text); }
+  section.clause p.muted { color: var(--text-muted); font-size: 15px; }
+  section.clause ul, section.clause ol { margin: 0 0 14px; padding-left: 22px; }
+  section.clause li { margin-bottom: 8px; }
+  section.clause li::marker { color: var(--text-faint); }
+  section.clause strong { color: var(--text); }
+
+  .role-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+    margin: 8px 0 20px;
+  }
+  .role-chip {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 8px; padding: 12px 14px;
+  }
+  .role-chip .r-name {
+    font-family: 'Sora', sans-serif; font-weight: 700; font-size: 13.5px;
+    color: var(--text); margin-bottom: 3px;
+  }
+  .role-chip .r-desc { font-size: 12.5px; color: var(--text-muted); line-height: 1.5; }
+
+  .safeguard-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 20px;
+  }
+  .safeguard {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 16px 18px;
+  }
+  .safeguard .s-title {
+    display: flex; align-items: center; gap: 8px;
+    font-family: 'Sora', sans-serif; font-weight: 700; font-size: 14px;
+    color: var(--text); margin-bottom: 6px;
+  }
+  .safeguard .s-title .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex: none; }
+  .safeguard p { font-size: 13.5px; color: var(--text-muted); margin: 0; line-height: 1.55; }
+
+  table.data-table {
+    width: 100%; border-collapse: collapse; margin: 8px 0 20px; font-size: 14.5px;
+  }
+  table.data-table th, table.data-table td {
+    text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top;
+  }
+  table.data-table th {
+    font-family: 'Sora', sans-serif; font-size: 11.5px; font-weight: 700;
+    letter-spacing: .03em; text-transform: uppercase; color: var(--text-muted);
+  }
+
+  .contact-card {
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 22px 24px; margin-top: 8px;
+  }
+  .contact-card .row { display: flex; gap: 10px; font-size: 15px; padding: 6px 0; }
+  .contact-card .row .k {
+    font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--text-faint);
+    width: 90px; flex: none; padding-top: 3px; text-transform: uppercase; letter-spacing: .04em;
+  }
+
+  .footer-note {
+    margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--border);
+    font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--text-faint); line-height: 1.8;
+  }
+
+  @media (max-width: 880px) {
+    .shell { grid-template-columns: 1fr; align-content: start; }
+    .sidebar { position: static; height: auto; padding: 18px 20px; overflow: visible; }
+    .sidebar nav.toc, .sidebar .meta-block { display: none; }
+    .brand { border-bottom: none; padding-bottom: 0; }
+    main { padding: 32px 20px 100px; }
+    .doc-header h1 { font-size: 28px; }
+    .role-grid { grid-template-columns: 1fr 1fr; }
+    .safeguard-grid { grid-template-columns: 1fr; }
+  }
+
+  @media print {
+    .sidebar { display: none; }
+    .shell { display: block; }
+    main { padding: 0; }
+    body { background: #fff; color: #000; font-size: 12pt; }
+    a { color: inherit; text-decoration: none; }
+    .summary-box, .not-public { border: 1px solid #ccc; background: #f6f6f6; }
+  }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="data:image/png;base64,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" alt="Mukambo">
+      <span class="full-name">Fuel-Station Operations &amp; Accounting</span>
+    </div>
+
+    <nav class="toc">
+      <p class="toc-label">On this page</p>
+      <a href="#s-1"><span class="n">01</span><span>Introduction &amp; scope</span></a>
+      <a href="#s-2"><span class="n">02</span><span>Who uses Mukambo</span></a>
+      <a href="#s-3"><span class="n">03</span><span>Information we process</span></a>
+      <a href="#s-4"><span class="n">04</span><span>Payroll &amp; statutory data</span></a>
+      <a href="#s-5"><span class="n">05</span><span>Mobile app permissions</span></a>
+      <a href="#s-6"><span class="n">06</span><span>How data is used</span></a>
+      <a href="#s-7"><span class="n">07</span><span>Access control &amp; safeguards</span></a>
+      <a href="#s-8"><span class="n">08</span><span>Sharing &amp; disclosure</span></a>
+      <a href="#s-9"><span class="n">09</span><span>Data retention</span></a>
+      <a href="#s-10"><span class="n">10</span><span>Your rights &amp; choices</span></a>
+      <a href="#s-11"><span class="n">11</span><span>Children's privacy</span></a>
+      <a href="#s-12"><span class="n">12</span><span>International transfers</span></a>
+      <a href="#s-13"><span class="n">13</span><span>Changes to this policy</span></a>
+      <a href="#s-14"><span class="n">14</span><span>Contact us</span></a>
+    </nav>
+
+    <div class="meta-block">
+      <div><strong>System</strong> — Mukambo Operations &amp; Accounting</div>
+      <div><strong>Operator</strong> — VultureNest</div>
+      <div><strong>Jurisdiction</strong> — Zimbabwe</div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="reading-column">
+      <header class="doc-header">
+        <p class="kicker">Legal · Data Protection</p>
+        <h1>Mukambo Privacy Policy</h1>
+        <p class="lede">Covers the Mukambo fuel-station operations and accounting platform — the web application and the mobile application used by fuel-dealer tenants and their sites.</p>
+        <div class="dates">
+          <span><b>Effective</b> October 9, 2026</span>
+          <span><b>Last updated</b> October 9, 2026</span>
+        </div>
+      </header>
+
+      <div class="summary-box">
+        <p class="label">In short</p>
+        <ul>
+          <li>Mukambo is for authorised staff of fuel-dealer tenants (such as Powerfuels) and their sites only — there is no public sign-up.</li>
+          <li>Every account has one role, scoped to a tenant and usually one site, and that scope is enforced by the database itself — not just hidden in the interface.</li>
+          <li>Approvals, meter readings, and every record change are kept in an append-only audit trail that nobody — not even an administrator — can edit or delete.</li>
+          <li>Payroll, fuel-price, and exchange-rate data are append-only and effective-dated — never silently overwritten.</li>
+        </ul>
+      </div>
+
+      <div class="not-public">
+        <span>🔒</span>
+        <div>
+          <b>Not a public app.</b> Accounts on Mukambo are created by a Tenant Administrator for authorised staff of a
+          fuel-dealer tenant (such as Powerfuels) and its sites. You cannot register yourself — if you are looking
+          for your login, contact your site's management, not VultureNest directly.
+        </div>
+      </div>
+
+      <section class="clause" id="s-1">
+        <h2><span class="idx">01</span>Introduction &amp; scope</h2>
+        <p>
+          This Privacy Policy explains how VultureNest (<strong>"VultureNest," "Mukambo," "we," "us,"</strong> or
+          <strong>"our"</strong>), the developer and operator of the Mukambo platform — comprising a web application
+          and a mobile application (together, the <strong>"Service"</strong>) — collects, uses, discloses, and
+          protects information when the Service is used.
+        </p>
+        <p>
+          Mukambo is provided to fuel-dealer businesses (each, a <strong>"tenant"</strong>) as customers of
+          VultureNest — for example, Powerfuels, a Zimbabwean Zuva Petroleum dealership operating sites including
+          Willowvale, Domboshava, Rusape, Checheche, and Nyika. Each tenant is the operator of its own operational
+          and financial data; VultureNest hosts and processes that data on the tenant's behalf, as described below.
+        </p>
+        <p>
+          By logging into or otherwise using the Service, you agree to the collection and use of information as
+          described in this Policy.
+        </p>
+      </section>
+
+      <section class="clause" id="s-2">
+        <h2><span class="idx">02</span>Who uses Mukambo</h2>
+        <p>
+          Every user is issued an account by a Tenant Administrator and assigned exactly one role, scoped to their
+          tenant and usually one site, which determines what they can see and do:
+        </p>
+        <div class="role-grid">
+          <div class="role-chip"><div class="r-name">Attendant</div><div class="r-desc">Captures driveway sales, meter readings, and shift handovers at the pump.</div></div>
+          <div class="role-chip"><div class="r-name">Shift Captain</div><div class="r-desc">Oversees a shift's reconciliation across attendants on-site.</div></div>
+          <div class="role-chip"><div class="r-name">Site Manager</div><div class="r-desc">First-line approver for their site's reconciliation and requests.</div></div>
+          <div class="role-chip"><div class="r-name">Shop Manager</div><div class="r-desc">Shop stock, pricing, and sales for their site.</div></div>
+          <div class="role-chip"><div class="r-name">Operations Manager</div><div class="r-desc">Physical measurements — meters, dips, deliveries, stock — across sites.</div></div>
+          <div class="role-chip"><div class="r-name">Accountant</div><div class="r-desc">Accounts, payments, reconciliations, GL postings, and adjustments.</div></div>
+          <div class="role-chip"><div class="r-name">Director</div><div class="r-desc">Final approvals above threshold; director-level reporting.</div></div>
+          <div class="role-chip"><div class="r-name">Tenant Administrator</div><div class="r-desc">Configures the tenant's platform and staff; no approval or posting authority.</div></div>
+          <div class="role-chip"><div class="r-name">Auditor</div><div class="r-desc">Read-only access across the tenant for external accounting review.</div></div>
+        </div>
+        <p class="muted">
+          A Platform Administrator role exists outside all tenants to operate the platform itself; it cannot read a
+          tenant's operational or financial data unless a time-limited, logged support grant has been raised for
+          that tenant.
+        </p>
+      </section>
+
+      <section class="clause" id="s-3">
+        <h2><span class="idx">03</span>Information we process</h2>
+        <h3>Account &amp; identity data</h3>
+        <ul>
+          <li>Full name, work email address, and password (stored as an argon2 hash, never in plain text);</li>
+          <li>Assigned role, tenant, and site scope;</li>
+          <li>Login activity, session data, and two-factor (TOTP) setup, where required for your role.</li>
+        </ul>
+        <h3>Operational data captured on site</h3>
+        <ul>
+          <li>Meter readings, tank dips, fuel deliveries, and stock movements;</li>
+          <li>Daily driveway and shift reconciliation records, by payment method and product;</li>
+          <li>Shop sales, and where a site operates them, Ecocash agency, rental, and canteen transactions.</li>
+        </ul>
+        <h3>Financial &amp; accounting data</h3>
+        <ul>
+          <li>Requisitions, expenses, invoices, and customer credit ("Account") balances;</li>
+          <li>Approval, posting, and journal records generated from the above;</li>
+          <li>Exceptions — flagged variances or irregularities — raised automatically by the system or by staff.</li>
+        </ul>
+        <p class="muted">
+          Much of this is business data belonging to the tenant rather than personal data about you — but where it
+          identifies you (e.g. "captured by," "approved by"), it is treated as personal data under this Policy.
+        </p>
+      </section>
+
+      <section class="clause" id="s-4">
+        <h2><span class="idx">04</span>Payroll &amp; statutory data</h2>
+        <p>
+          For users processed through payroll, the Service additionally holds employment and payroll information
+          needed to run payroll and meet statutory obligations, including pay rate, hours worked, statutory
+          deduction records, and the bank or mobile money details used to disburse salaries. Payroll data is visible
+          only to roles with payroll access — not to every Accountant or Manager by default.
+        </p>
+        <p>
+          Once a payroll run is approved, it locks and can no longer be edited, preserving an accurate historical
+          record for statutory reporting.
+        </p>
+      </section>
+
+      <section class="clause" id="s-5">
+        <h2><span class="idx">05</span>Mobile app permissions</h2>
+        <p>The Mukambo mobile app is used for field capture at a site, including offline, with data syncing once back online. It may request:</p>
+        <table class="data-table">
+          <thead><tr><th>Permission</th><th>Why we ask</th></tr></thead>
+          <tbody>
+            <tr><td>Camera &amp; photo library</td><td>To attach photos as evidence alongside a meter reading, delivery, or exception — only accessed when a photo is added.</td></tr>
+            <tr><td>Biometric login</td><td>To unlock the app with your device's fingerprint or face recognition, where you choose to enable it. Biometric data stays on your device — Mukambo never receives it.</td></tr>
+            <tr><td>Local storage</td><td>To keep readings, reconciliations, and drafts captured at a site available offline, so nothing is lost before it can sync.</td></tr>
+            <tr><td>Push notifications</td><td>To alert you to approvals, exceptions, and requests assigned to your role.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="clause" id="s-6">
+        <h2><span class="idx">06</span>How data is used</h2>
+        <p>We use the information processed by the Service to:</p>
+        <ul>
+          <li>Capture, validate, reconcile, approve, and post daily site operations and financial records;</li>
+          <li>Enforce segregation of duties, so nobody can approve or post their own document;</li>
+          <li>Compute statutory payroll obligations and generate payslips and schedules, for payroll-enabled roles;</li>
+          <li>Maintain an audit trail of who created, changed, or approved each record;</li>
+          <li>Provide role- and site-specific dashboards and exception alerts;</li>
+          <li>Secure the platform and investigate suspected misuse.</li>
+        </ul>
+      </section>
+
+      <section class="clause" id="s-7">
+        <h2><span class="idx">07</span>Access control &amp; safeguards</h2>
+        <p>The Service's data-protection design is built around a small number of hard rules, enforced by the platform itself — not just policy:</p>
+        <div class="safeguard-grid">
+          <div class="safeguard"><div class="s-title"><span class="dot"></span>No self-approval</div><p>Whoever captures or raises a document can never be the one who approves or posts it.</p></div>
+          <div class="safeguard"><div class="s-title"><span class="dot"></span>Tenant &amp; site scoping</div><p>Enforced by PostgreSQL row-level security at the database itself — not just hidden in the interface.</p></div>
+          <div class="safeguard"><div class="s-title"><span class="dot"></span>Posted records are final</div><p>Once posted, a record is never edited or deleted — only corrected through an approved, linked reversal or adjustment.</p></div>
+          <div class="safeguard"><div class="s-title"><span class="dot"></span>Append-only audit log</div><p>Every change is logged with actor, tenant, and timestamp; the database grants no update or delete on it, to anyone.</p></div>
+          <div class="safeguard"><div class="s-title"><span class="dot"></span>Two-factor authentication</div><p>Required for Accountant, Director, Tenant Administrator, and Platform Administrator roles.</p></div>
+          <div class="safeguard"><div class="s-title"><span class="dot"></span>Read-only auditor access</div><p>The Auditor role can view tenant records but cannot create, edit, approve, or post anything.</p></div>
+        </div>
+      </section>
+
+      <section class="clause" id="s-8">
+        <h2><span class="idx">08</span>Sharing &amp; disclosure</h2>
+        <p>We do not sell personal or financial data. Information in the Service is shared only:</p>
+        <ul>
+          <li><strong>Within your tenant</strong> — to the roles and site scope that legitimately need it, as set out in Section 2;</li>
+          <li><strong>With statutory bodies</strong> — such as ZIMRA, NSSA, and other relevant authorities, where a payroll or tax obligation legally requires it;</li>
+          <li><strong>With VultureNest</strong> — as the developer that hosts, maintains, and provides technical support for the Service, under confidentiality obligations to each tenant;</li>
+          <li><strong>Where legally required</strong> — to comply with a legal obligation, or to protect the rights, property, or safety of a tenant, its staff, or others.</li>
+        </ul>
+      </section>
+
+      <section class="clause" id="s-9">
+        <h2><span class="idx">09</span>Data retention</h2>
+        <p>
+          Operational data is retained for as long as your account is active and needed to run the tenant's
+          business. Financial, tax, and payroll records are retained for the periods required by applicable
+          Zimbabwean statutory and tax record-keeping obligations, even after an account is deactivated. Audit-log
+          entries are retained indefinitely, by design, as an append-only record.
+        </p>
+      </section>
+
+      <section class="clause" id="s-10">
+        <h2><span class="idx">10</span>Your rights &amp; choices</h2>
+        <p>Subject to applicable law, including Zimbabwe's Cyber and Data Protection Act, you may:</p>
+        <ul>
+          <li>Ask what personal data the Service holds about you;</li>
+          <li>Ask us to correct inaccurate personal data;</li>
+          <li>Ask us to delete personal data that is not subject to a statutory retention requirement (this does not extend to posted, payroll, tax, or audit records your tenant is legally required to keep);</li>
+          <li>Raise a concern about how your data is being used.</li>
+        </ul>
+        <p class="muted">To exercise these rights, start with your tenant's Administrator, since they manage your account; you can also contact us using the details in Section 14.</p>
+      </section>
+
+      <section class="clause" id="s-11">
+        <h2><span class="idx">11</span>Children's privacy</h2>
+        <p>
+          The Service is a workplace tool for employees and contractors and is not directed at, or intended for use
+          by, children. We do not knowingly collect personal data from children through the Service.
+        </p>
+      </section>
+
+      <section class="clause" id="s-12">
+        <h2><span class="idx">12</span>International transfers</h2>
+        <p>
+          Hosting and technical infrastructure supporting the Service may be located outside Zimbabwe. Where this is
+          the case, we take reasonable steps to ensure your information continues to receive an appropriate standard
+          of protection.
+        </p>
+      </section>
+
+      <section class="clause" id="s-13">
+        <h2><span class="idx">13</span>Changes to this policy</h2>
+        <p>
+          We may update this Policy from time to time. We will update the "Last updated" date above and, for
+          material changes, notify affected users through the Service or via their Tenant Administrator.
+        </p>
+      </section>
+
+      <section class="clause" id="s-14">
+        <h2><span class="idx">14</span>Contact us</h2>
+        <p>Questions about this Privacy Policy or a data request can be directed to:</p>
+        <div class="contact-card">
+          <div class="row"><span class="k mono">Operator</span><span>VultureNest</span></div>
+          <div class="row"><span class="k mono">Built for</span><span>Fuel-dealer tenants (e.g. Powerfuels)</span></div>
+          <div class="row"><span class="k mono">Email</span><span><a href="mailto:info@vulturenest.org">info@vulturenest.org</a></span></div>
+          <div class="row"><span class="k mono">Phone</span><span><a href="tel:+263783347616">+263 78 334 7616</a></span></div>
+          <div class="row"><span class="k mono">Address</span><span>16175 Damofalls, Ruwa, Zimbabwe</span></div>
+        </div>
+      </section>
+
+      <div class="footer-note">
+        Mukambo Privacy Policy — effective 2026-10-09 — provided for Google Play Store Console submission.
+      </div>
+    </div>
+  </main>
+</div>
+
+<script>
+(function () {
+  var sections = document.querySelectorAll('section.clause');
+  var linkMap = {};
+  document.querySelectorAll('nav.toc a').forEach(function (a) {
+    linkMap[a.getAttribute('href').slice(1)] = a;
+  });
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var link = linkMap[entry.target.id];
+      if (!link) return;
+      if (entry.isIntersecting) {
+        document.querySelectorAll('nav.toc a.active').forEach(function (l) { l.classList.remove('active'); });
+        link.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
+  sections.forEach(function (s) { observer.observe(s); });
+})();
+</script>
+
+</body>
+</html>
